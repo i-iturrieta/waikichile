@@ -113,3 +113,7 @@
 # ruta estuvo publicada un día, y las dos redirecciones del sitio viejo de
 # más arriba apuntaban a ella.
 /accesorios/controlador-de-presion/ /accesorios/controlador-de-presion-automatico/ 301
+
+# Nueva (07-12-2026) — la Mini Nahuen pasó a llamarse Alün (mismo equipo,
+# ficha nueva). Ver content/productos/alun.ts.
+/productos/mini-nahuen/ /productos/alun/ 301

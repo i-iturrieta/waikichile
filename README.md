@@ -30,7 +30,7 @@ Todo el contenido editable vive en `content/`, separado del código:
 
 | Ruta | Qué es |
 |---|---|
-| `content/productos/*.ts` | Waiki, Chakay, Nahuen, Mini Nahuen |
+| `content/productos/*.ts` | Waiki, Chakay, Nahuen, Alün |
 | `content/accesorios/*.ts` | Controlador de presión, rejilla del quemador |
 | `content/instalaciones.ts` | Galería de 29 instalaciones reales |
 | `content/resenas.ts` | Reseñas de clientes |

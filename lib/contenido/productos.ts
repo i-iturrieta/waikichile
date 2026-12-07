@@ -7,7 +7,7 @@
  * ordenada por `orden`.
  *
  * El catálogo publicado hoy son cuatro fichas —`waiki.ts`, `chakay.ts`,
- * `nahuen.ts` y `mini-nahuen.ts`—, en ese orden (`orden` 1 a 4). Nahuen se
+ * `nahuen.ts` y `alun.ts` (ex Mini Nahuen, renombrada el 07-12-2026)—, en ese orden (`orden` 1 a 4). Nahuen se
  * incorporó el 05-09-2026, al llegar sus primeras fotografías reales: hasta
  * entonces estaba en `borrador: true` y `filtrarPublicables` lo dejaba fuera
  * de `productos` (pero no de `todosLosProductos`, que es lo que mira el

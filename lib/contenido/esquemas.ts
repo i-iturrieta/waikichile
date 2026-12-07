@@ -150,6 +150,11 @@ export const productoSchema = conBorrador({
    * en `false`: no se reserva un controlador de $85.000 con un 30%.
    */
   usaCondicionesEstandar: z.boolean(),
+  /**
+   * Videos propios del producto (`public/medios/`), opcional. Se declara con
+   * `z.lazy` porque `medioSchema` se define más abajo, junto al blog.
+   */
+  videos: z.array(z.lazy(() => medioSchema)).optional(),
   destacado: z.boolean(),
   orden: z.number().int(),
 });

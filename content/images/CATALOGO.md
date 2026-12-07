@@ -40,11 +40,13 @@ Todos parten como marcador de posición (fondo plano, nombre rotulado encima, ge
 
 Nota: `-1` y `-2` miden 1200×1600 y 900×1600 px — bajo los 2000 px del contrato, así que el pipeline las procesa con aviso. Pendiente pedirlas en resolución completa.
 
-## producto-mini-nahuen (3)
+## producto-alun (2) — ex Mini Nahuen
 
-- `producto-mini-nahuen-1.jpg`
-- `producto-mini-nahuen-2.jpg`
-- `producto-mini-nahuen-3.jpg` — ficha técnica fotografiada (medidas, potencia, valor)
+- `producto-alun-1.jpg`, `producto-alun-2.jpg` — antes `producto-mini-nahuen-1/-2.jpg` (renombradas el 07-12-2026, al pasar la Mini Nahuen a llamarse Alün). La foto de la ficha antigua (`producto-mini-nahuen-3.jpg`) se borró: tenía el nombre y las medidas viejas.
+
+## producto-cocinilla (1)
+
+- `producto-cocinilla-1.jpg` — cocinilla encendida sobre mesa de madera (07-12-2026). Sus 2 videos están en `public/medios/` (no pasan por el pipeline).
 
 ## accesorio-controlador-automatico (5)
 

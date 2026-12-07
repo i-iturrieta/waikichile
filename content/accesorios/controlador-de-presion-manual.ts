@@ -60,14 +60,14 @@ const controladorDePresionManual: Accesorio = {
   tagline: 'La llave de tiro que regulas a mano, para un consumo estable de pellet.',
   descripcion:
     'El controlador de presión —también llamado regulador de tiro— es una válvula que se instala en el conducto de salida de humos y regula sus cambios de presión. Las condiciones climáticas de cada lugar y el funcionamiento particular de cada combustión varían con frecuencia, lo que hace que la depresión generada en la base cambie constantemente; el controlador mantiene esas condiciones estables y evita que el consumo de pellet aumente sin necesidad.\n\n' +
-    'Esta es la versión manual: una palanca en el tramo de caño, justo sobre la cubierta del equipo, que se gira a mano para abrir o cerrar el paso. Es la que viene incluida en el valor de la Mini Nahuen. Si prefieres que el ajuste se haga solo, existe además el controlador de presión automático.',
+    'Esta es la versión manual: una palanca en el tramo de caño, justo sobre la cubierta del equipo, que se gira a mano para abrir o cerrar el paso. Es la que viene incluida en el valor de la Alün. Si prefieres que el ajuste se haga solo, existe además el controlador de presión automático.',
   precio: { tipo: 'fijo', monto: 45000, incluyeIva: true },
   superficieRecomendada: null,
   medidas: null,
   especificaciones: [
     { etiqueta: 'Material', valor: 'Acero inoxidable' },
     { etiqueta: 'Funcionamiento', valor: 'Manual: se regula girando la palanca' },
-    { etiqueta: 'Incluido en', valor: 'Mini Nahuen' },
+    { etiqueta: 'Incluido en', valor: 'Alün' },
   ],
   colores: [],
   plazoEntrega: null,

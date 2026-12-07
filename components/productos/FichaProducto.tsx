@@ -63,6 +63,7 @@ import type { Producto } from '@/lib/contenido/esquemas';
 import { obtenerAccesorio } from '@/lib/contenido/accesorios';
 import { formatearPrecio } from './formatearPrecio';
 import CondicionesCompra from './CondicionesCompra';
+import Reproductor from '@/components/blog/Reproductor';
 
 export interface FichaProductoProps {
   producto: Producto;
@@ -129,7 +130,7 @@ export default function FichaProducto({ producto, vidaUtil, esRepuesto }: FichaP
               de donde sale textualmente la regla de los 3,5 metros que este
               mismo aviso repite— y el que el dueño valorizó en $85.000. El
               manual no tiene documentada ninguna condición de uso; lo único
-              que se sabe de él es que la Mini Nahuen lo trae incluido. */}
+              que se sabe de él es que la Alün (ex Mini Nahuen) lo trae incluido. */}
           {producto.requiereControlador && (
             <div className="rounded-r-[10px] border-l-[3px] border-marca bg-marca/10 p-4">
               <p className="text-cuerpo text-texto">
@@ -157,6 +158,18 @@ export default function FichaProducto({ producto, vidaUtil, esRepuesto }: FichaP
               </p>
             ))}
           </div>
+
+          {/* Videos del producto (ronda 07-12-2026, primero la Cocinilla).
+              Mismo `Reproductor` que las entrevistas del blog: archivos
+              propios en `public/medios/`, sin servicios de terceros. */}
+          {producto.videos && producto.videos.length > 0 && (
+            <div className="flex flex-col gap-4">
+              <Titulo nivel={2}>Videos</Titulo>
+              {producto.videos.map((medio) => (
+                <Reproductor key={medio.archivo} medio={medio} />
+              ))}
+            </div>
+          )}
 
           {/* Garantía, destacada aparte de la tabla general — ver el
               comentario de cabecera. Omitida entera si ninguna

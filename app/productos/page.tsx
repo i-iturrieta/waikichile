@@ -32,7 +32,7 @@ import { enPalabrasCapital } from '@/lib/texto/numeros';
 
 export const metadata: Metadata = construirMetadata({
   titulo: 'Productos',
-  descripcion: 'Waiki, Chakay, Nahuen y Mini Nahuen: los equipos de tiro natural a pellet de Waiki Chile, sin electricidad.',
+  descripcion: 'Waiki, Chakay, Nahuen y Alün: los equipos de tiro natural a pellet de Waiki Chile, sin electricidad.',
   ruta: '/productos/',
 });
 

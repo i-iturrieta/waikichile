@@ -7,7 +7,9 @@
  * `usaCondicionesEstandar: false` (no se reserva con un 30%).
  * Medidas sin peso → `medidas: null`.
  *
- * `borrador: true` hasta que lleguen las fotos (`producto-cocinilla-1.jpg`…).
+ * Ronda 07-12-2026: llega 1 foto real (`producto-cocinilla-1.jpg`) y 2
+ * videos de WhatsApp (28-11-2026), recomprimidos con ffmpeg (crf 28) en
+ * `public/medios/`. Con eso pasa a `borrador: false`.
  */
 
 import type { Producto } from '../../lib/contenido/esquemas.ts';
@@ -37,12 +39,16 @@ const cocinilla: Producto = {
   plazoEntrega: null,
   incluye: [],
   noIncluye: [],
-  imagenes: [{ archivo: 'producto-cocinilla-1.jpg', alt: 'Cocinilla portátil Waiki de acero' }],
+  imagenes: [{ archivo: 'producto-cocinilla-1.jpg', alt: 'Cocinilla portátil Waiki de acero, encendida con alcohol sobre una mesa de madera' }],
+  videos: [
+    { tipo: 'video', archivo: '/medios/cocinilla-funcionamiento.mp4', titulo: 'Cómo se usa: encendido con alcohol y un huevo frito', poster: '/medios/portada-cocinilla-funcionamiento.jpg', duracion: '1:46' },
+    { tipo: 'video', archivo: '/medios/cocinilla-receta.mp4', titulo: 'Cocinando en la mesa con la cocinilla', poster: '/medios/portada-cocinilla-receta.jpg', duracion: '0:12' },
+  ],
   requiereControlador: false,
   usaCondicionesEstandar: false,
   destacado: false,
   orden: 6,
-  borrador: true,
+  borrador: false,
 };
 
 export default cocinilla;

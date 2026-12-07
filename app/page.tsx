@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   ...construirMetadata({
     titulo: TITULO_INICIO,
     descripcion:
-      'Waiki, Chakay, Nahuen y Mini Nahuen: equipos de tiro natural a pellet, sin electricidad ni electrónica. Compara tu ahorro frente a la leña y conoce los cuatro modelos.',
+      'Waiki, Chakay, Nahuen y Alün: equipos de tiro natural a pellet, sin electricidad ni electrónica. Compara tu ahorro frente a la leña y conoce los cuatro modelos.',
     ruta: '/',
   }),
   title: { absolute: TITULO_INICIO },

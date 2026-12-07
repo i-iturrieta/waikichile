@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     template: "%s | Waiki Chile",
   },
   description:
-    "Waiki Chile diseña y fabrica equipos para calefaccionar con pellet: Waiki, Chakay, Nahuen y Mini Nahuen. Tiro natural, sin electricidad ni electrónica.",
+    "Waiki Chile diseña y fabrica equipos para calefaccionar con pellet: Waiki, Chakay, Nahuen y Alün. Tiro natural, sin electricidad ni electrónica.",
 };
 
 /**
