@@ -164,11 +164,10 @@ const alun: Producto = {
   noIncluye: [],
   imagenes: [
     { archivo: 'producto-alun-3.jpg', alt: 'Estufa Alün negra con aplicaciones en blanco, encendida en un living luminoso' },
-    { archivo: 'producto-alun-4.jpg', alt: 'Estufa Alün negra, encendida en un living con muro de madera' },
     { archivo: 'producto-alun-1.jpg', alt: 'Estufa Alün negra con aplicaciones en rojo, instalada y encendida junto a un sillón' },
     { archivo: 'producto-alun-2.jpg', alt: 'Estufa Alün negra, instalada y encendida, con un gato sentado junto al equipo' },
   ],
-  // Ronda 07-12-2026: 2 imágenes nuevas de la clienta (`-3`, `-4`) y un
+  // Ronda 07-12-2026: 1 imagen nueva de la clienta (`-3`; la otra que envió medía 384×512 px, bajo el mínimo de 640 — pedir una más grande) y un
   // video del equipo (WhatsApp 28-11-2026, recomprimido).
   videos: [
     { tipo: 'video', archivo: '/medios/alun-recorrido.mp4', titulo: 'La Alün por dentro: puerta, regulador y limpiador de ceniza', poster: '/medios/portada-alun-recorrido.jpg', duracion: '1:21' },
